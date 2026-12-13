@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://7ivjt45trus3"]
+
+[ext_resource type="Script" uid="uid://cccjuvr4b7klh" path="res://main_menu.gd" id="1_06t4h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rvmg6"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+
+[node name="MainMenu" type="Control" unique_id=17344396]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06t4h")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=571973535]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -185.0
+offset_top = 184.0
+offset_right = 195.0
+offset_bottom = 260.0
+grow_horizontal = 2
+theme_override_font_sizes/normal_font_size = 50
+theme_override_font_sizes/bold_font_size = 50
+bbcode_enabled = true
+text = "[b] Clash of Steel
+"
+
+[node name="Button" type="Button" parent="." unique_id=2061158752]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -135.5
+offset_top = -41.5
+offset_right = 135.5
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_rvmg6")
+text = "Play!!!"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

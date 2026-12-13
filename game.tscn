@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c8bw74funeaf4"]
+
+[ext_resource type="Script" uid="uid://beqr8wggl4ee8" path="res://game.gd" id="1_7jktm"]
+[ext_resource type="PackedScene" uid="uid://raueiw6k7t8w" path="res://player.tscn" id="1_e2o6t"]
+[ext_resource type="PackedScene" uid="uid://c0vuqgbr5gs3t" path="res://boss.tscn" id="2_feb5d"]
+[ext_resource type="PackedScene" uid="uid://co4suyx12eh8p" path="res://slider_bar.tscn" id="3_feb5d"]
+[ext_resource type="PackedScene" uid="uid://bxobyjy84n8on" path="res://player_buttons.tscn" id="6_ryrav"]
+
+[node name="game" type="Node2D" unique_id=1778499470]
+script = ExtResource("1_7jktm")
+
+[node name="boss" parent="." unique_id=122245422 instance=ExtResource("2_feb5d")]
+
+[node name="player" parent="." unique_id=1187038984 instance=ExtResource("1_e2o6t")]
+
+[node name="slider_bar" parent="." unique_id=419277930 instance=ExtResource("3_feb5d")]
+
+[node name="player_buttons" parent="." unique_id=294975681 instance=ExtResource("6_ryrav")]

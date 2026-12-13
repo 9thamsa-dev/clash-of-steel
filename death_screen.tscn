@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://b2fueifbau2tu"]
+
+[ext_resource type="Script" uid="uid://blqg7jog2egtt" path="res://death_screen.gd" id="1_if853"]
+
+[node name="death_screen" type="Control" unique_id=888336927]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_if853")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=340529009]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -149.0
+offset_top = -119.0
+offset_right = 148.0
+offset_bottom = -38.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 50
+theme_override_font_sizes/bold_font_size = 50
+bbcode_enabled = true
+text = "[b] YOU DIED!"

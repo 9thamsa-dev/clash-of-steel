@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://daofosf8e160x"]
+
+[ext_resource type="Script" uid="uid://hnkpqxq1pe2q" path="res://slider_hitbox.gd" id="1_wdl38"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p1nb7"]
+size = Vector2(32, 86)
+
+[node name="slider_hitbox" type="Area2D" unique_id=622764080]
+collision_layer = 3
+script = ExtResource("1_wdl38")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=97640768]
+offset_left = -19.0
+offset_top = -46.0
+offset_right = 19.0
+offset_bottom = 46.0
+color = Color(0.8111275, 0.8111274, 0.8111274, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=620347698]
+shape = SubResource("RectangleShape2D_p1nb7")

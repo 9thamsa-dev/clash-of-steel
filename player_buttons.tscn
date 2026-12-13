@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://bxobyjy84n8on"]
+
+[ext_resource type="Script" uid="uid://bvb2rdl2daq3x" path="res://attack_opt.gd" id="1_rvmg6"]
+[ext_resource type="Script" uid="uid://cepbftbokqlbp" path="res://heal_opt.gd" id="2_eu2x0"]
+
+[sub_resource type="GDScript" id="GDScript_xtw23"]
+script/source = "extends Control
+
+
+"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rvmg6"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eu2x0"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+
+[node name="player_buttons" type="Control" unique_id=294975681]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = 1.0
+offset_right = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = SubResource("GDScript_xtw23")
+
+[node name="attack_opt" type="Button" parent="." unique_id=67836954]
+layout_mode = 1
+offset_right = 260.0
+offset_bottom = 180.0
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_rvmg6")
+text = "Attack!"
+script = ExtResource("1_rvmg6")
+
+[node name="heal_opt" type="Button" parent="." unique_id=1863103454]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -130.0
+offset_top = -90.0
+offset_right = 130.0
+offset_bottom = 90.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_eu2x0")
+text = "Heal!"
+script = ExtResource("2_eu2x0")
+
+[connection signal="pressed" from="attack_opt" to="attack_opt" method="_on_pressed"]
+[connection signal="pressed" from="heal_opt" to="heal_opt" method="_on_pressed"]

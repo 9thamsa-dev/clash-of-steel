@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://co4suyx12eh8p"]
+
+[ext_resource type="Script" uid="uid://i0feadokpo7p" path="res://slider_bar.gd" id="1_cltpu"]
+[ext_resource type="PackedScene" uid="uid://daofosf8e160x" path="res://slider_hitbox.tscn" id="3_uh8ia"]
+[ext_resource type="Script" uid="uid://bfi1t72lbs6ab" path="res://damage_x_1.gd" id="4_np640"]
+[ext_resource type="Script" uid="uid://c7rpcvilxrgkl" path="res://damage_x_2.gd" id="5_kgdej"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fc0e3"]
+size = Vector2(1139, 19)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p1nb7"]
+size = Vector2(32, 86)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7iqk5"]
+size = Vector2(30, 86)
+
+[node name="slider_bar" type="Area2D" unique_id=419277930]
+script = ExtResource("1_cltpu")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=675770547]
+offset_left = -578.0
+offset_top = -14.0
+offset_right = 574.0
+offset_bottom = 12.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1672123596]
+position = Vector2(-2.5, -0.5)
+scale = Vector2(1.0000002, 1)
+shape = SubResource("RectangleShape2D_fc0e3")
+
+[node name="slider_hitbox" parent="." unique_id=622764080 instance=ExtResource("3_uh8ia")]
+
+[node name="damage_x1" type="Area2D" parent="." unique_id=247647047]
+script = ExtResource("4_np640")
+
+[node name="ColorRect" type="ColorRect" parent="damage_x1" unique_id=2038904015]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.0
+offset_top = -45.0
+offset_right = 17.0
+offset_bottom = 45.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.8666667, 0.8862745, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="damage_x1" unique_id=833597571]
+shape = SubResource("RectangleShape2D_p1nb7")
+
+[node name="damage_x2" type="Area2D" parent="." unique_id=523505841]
+script = ExtResource("5_kgdej")
+
+[node name="ColorRect" type="ColorRect" parent="damage_x2" unique_id=214576582]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.0
+offset_top = -45.0
+offset_right = 17.0
+offset_bottom = 45.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.46666667, 0.078431375, 0.023529412, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="damage_x2" unique_id=1390811047]
+shape = SubResource("RectangleShape2D_7iqk5")
+
+[connection signal="area_entered" from="slider_hitbox" to="slider_hitbox" method="_on_area_entered"]
